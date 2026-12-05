@@ -6,7 +6,7 @@ authors:
   - family-names: "Marinoni Moretto"
     given-names: "Francesco"
     orcid: "https://orcid.org/0009-0004-0096-4712"
-version: "1.0"
+version: "1.1"
 date-released: "2026-12-05"
 license: CC-BY-4.0
 repository-code: "https://github.com/frmoretto/agent-incident-reports"
