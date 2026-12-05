@@ -6,6 +6,7 @@ Each report follows the same structure (see [STANDARD.md](STANDARD.md)): summary
 
 | Closed | Report | What happened |
 | --- | --- | --- |
+| 2026-12-05 | [The changelog watcher piled up fifty pull requests](reports/2026-12-05_changelog-watcher-pr-pileup.md) | A daily watcher opened a review pull request every day for 51 days and none was merged; the public changelog stayed stale while every run was green. |
 | 2026-12-04 | [Near miss: the agent miscopied an email address](reports/2026-12-04_miscopied-address.md) | The new reading model dropped two letters from an address; a verbatim check blocked the send. Addresses are now always copied by code, not by the model. |
 | 2026-12-02 | [Dedicated-copy agent outage](reports/2026-12-02_dedicated-copy-agent-outage.md) | For up to 8 days the agent read no command at all: the model provider changed how it served structured-output requests, with no change in the agent's code. |
 | 2026-12-02 | [ArXiParse: stalled deploys and broken Enhance](reports/2026-12-02_arxiparse-stalled-deploys-broken-enhance.md) | For about 26 hours no update reached production because a hosting domain had expired; once deploys resumed, a pinned library rejected a parameter. |
