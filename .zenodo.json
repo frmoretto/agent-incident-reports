@@ -1,0 +1,17 @@
+{
+  "title": "Agent incident reports",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "<p>Blameless postmortems of incidents in small AI agents and services run in production by the author. Three reports (2 and 4 December 2026): a dedicated-copy agent that read no command for up to 8 days after a silent change by its model provider; a near miss in which the new model miscopied an email address; ArXiParse, where deploys stalled for 26 hours and a pinned library then broke a feature. Written as teaching case studies and as the cases behind the technical note <em>The Dead Agent Switch</em>.</p>",
+  "creators": [
+    {
+      "name": "Marinoni Moretto, Francesco",
+      "orcid": "0009-0004-0096-4712",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["AI agents", "incident reports", "postmortems", "reliability", "dead agent switch", "LLM drift"],
+  "language": "eng",
+  "version": "1.0"
+}
