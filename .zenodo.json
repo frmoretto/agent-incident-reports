@@ -2,7 +2,7 @@
   "title": "Agent incident reports",
   "upload_type": "publication",
   "publication_type": "report",
-  "description": "<p>Blameless postmortems of incidents in small AI agents and services run in production by the author. Four reports (2 to 5 December 2026): a dedicated-copy agent that read no command for up to 8 days after a silent change by its model provider; a near miss in which the new model miscopied an email address; ArXiParse, where deploys stalled for 26 hours and a pinned library then broke a feature; a changelog watcher that opened a review pull request every day for 51 days while none was merged and every run was green. Written as teaching case studies and as the cases behind the technical note <em>The Dead Agent Switch</em>.</p>",
+  "description": "<p>Blameless postmortems of incidents in small AI agents and services run in production by the author. Four reports (2 to 5 December 2026): a dedicated-copy agent that read no command for up to 8 days after a silent change by its model provider; a near miss in which the new model miscopied an email address; ArXiParse, where deploys stalled for 26 hours and a pinned library then broke a feature; a changelog watcher that opened a review pull request every day for 51 days while none was merged and every run was green. Written as teaching case studies and as the cases behind the technical note <em>Verification Lease: renewing an AI agent's authority only with fresh proof of correct work</em> (formerly titled <em>The Dead Agent Switch</em>; https://doi.org/10.5281/zenodo.24861450).</p>",
   "creators": [
     {
       "name": "Marinoni Moretto, Francesco",
@@ -11,7 +11,21 @@
     }
   ],
   "license": "cc-by-4.0",
-  "keywords": ["AI agents", "incident reports", "postmortems", "reliability", "dead agent switch", "LLM drift"],
+  "keywords": [
+    "AI agents",
+    "incident reports",
+    "postmortems",
+    "reliability",
+    "verification lease",
+    "LLM drift"
+  ],
   "language": "eng",
-  "version": "1.1"
+  "version": "1.2",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24861450",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
 }

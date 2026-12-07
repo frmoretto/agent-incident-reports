@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use these reports, please cite them as below."
 title: "Agent incident reports"
-abstract: "Blameless postmortems of incidents in small AI agents and services run in production, written as teaching case studies and as the cases behind the technical note The Dead Agent Switch."
+abstract: "Blameless postmortems of incidents in small AI agents and services run in production, written as teaching case studies and as the cases behind the technical note Verification Lease (formerly titled The Dead Agent Switch), https://doi.org/10.5281/zenodo.24861450."
 authors:
   - family-names: "Marinoni Moretto"
     given-names: "Francesco"
     orcid: "https://orcid.org/0009-0004-0096-4712"
-version: "1.1"
-date-released: "2026-12-05"
+version: "1.2"
+date-released: "2026-12-07"
 license: CC-BY-4.0
 repository-code: "https://github.com/frmoretto/agent-incident-reports"
 keywords:
@@ -15,4 +15,4 @@ keywords:
   - incident reports
   - postmortems
   - reliability
-  - dead agent switch
+  - verification lease

@@ -1,6 +1,6 @@
 # Agent incident reports
 
-Blameless postmortems of incidents in small AI agents and services that Francesco Marinoni Moretto runs in production. They are written as case studies for teaching, and they are the cases behind the technical note *The Dead Agent Switch: presuming an AI agent broken without fresh proof of correct work* (2026).
+Blameless postmortems of incidents in small AI agents and services that Francesco Marinoni Moretto runs in production. They are written as case studies for teaching, and they are the cases behind the technical note *Verification Lease: renewing an AI agent's authority only with fresh proof of correct work* (2026), https://doi.org/10.5281/zenodo.24861450. Earlier drafts of the note were titled *The Dead Agent Switch*.
 
 Each report follows the same structure (see [STANDARD.md](STANDARD.md)): summary, impact, timeline, diagnosis with the wrong hypotheses, cause, repeatability and choice of fix, fix and verification, what we change, lessons for the classroom.
 
